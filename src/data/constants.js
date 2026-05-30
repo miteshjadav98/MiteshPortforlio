@@ -27,11 +27,11 @@ export const PROJECTS = [
   },
   {
     id: 2,
-    title: "Khatabook CRM",
-    description: "A production-ready, multi-tenant SaaS application for shopkeepers to manage digital ledgers, inventory, and customers. Built with Next.js and NestJS, featuring secure data isolation, RBAC, atomic transactions, and a unique 'Shop Code' login system.",
-    tech: ["Next.js (App Router)", "NestJS", "PostgreSQL", "Prisma ORM", "Supabase", "Nginx", "PM2", "DigitalOcean"],
+    title: "AI KhataBook – CRM with Voice AI",
+    description: "A next-generation CRM ecosystem for shopkeepers featuring a multilingual AI Voice Assistant. Shopkeepers can manage ledgers, inventory, and customers through a modern UI, or simply speak to an AI Copilot in Hindi, Gujarati, or English to query their shop data conversationally using LangGraph and Sarvam AI.",
+    tech: ["Next.js", "NestJS", "FastAPI", "LangGraph", "Ollama", "Sarvam AI", "PostgreSQL", "Prisma", "PM2"],
     demoUrl: "https://app.miteklabs.tech",
-    githubUrl: "https://github.com/miteshjadav98/KhataBookApp"
+    githubUrl: "https://github.com/miteshjadav98/AIKhataBookAssistant"
   },
   {
     id: 3,
@@ -52,7 +52,7 @@ export const SKILLS = [
   {
     category: "AI & Machine Learning",
     icon: BrainCircuit,
-    items: ["RAG Pipelines", "LLMs (OpenAI, Ollama)", "Prompt Engineering", "LangChain", "Chatbots", "LUIS", "QnA Maker"]
+    items: ["RAG Pipelines", "LLMs (OpenAI, Ollama)", "LangChain", "LangGraph", "Prompt Engineering", "Sarvam AI (TTS/STT)", "Chatbots", "LUIS", "QnA Maker"]
   },
   {
     category: "Databases & Cloud",
