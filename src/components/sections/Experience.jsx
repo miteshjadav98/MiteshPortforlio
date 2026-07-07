@@ -25,15 +25,15 @@ export function Experience() {
                 <div className="flex items-center justify-center w-10 h-10 rounded-full border border-white/10 bg-[#111] text-blue-500 shadow shrink-0">
                   <div className="w-2 h-2 rounded-full bg-blue-500" />
                 </div>
-                <div className="w-[calc(100%-4rem)] glass p-6 rounded-2xl">
+                <div className="w-[calc(100%-3.5rem)] sm:w-[calc(100%-4rem)] glass p-5 sm:p-6 rounded-2xl transition-colors hover:border-white/20">
                   <div className="flex flex-col mb-4">
                     <span className="text-blue-400 text-sm font-medium mb-1">{exp.duration}</span>
                     <h4 className="text-lg font-bold text-white">{exp.role}</h4>
                     <span className="text-gray-400 text-sm">{exp.company}</span>
                   </div>
-                  <ul className="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                  <ul className="space-y-2 text-sm text-gray-400 list-disc pl-5 marker:text-blue-500/70">
                     {exp.highlights.map((highlight, i) => (
-                      <li key={i}>{highlight}</li>
+                      <li key={i} className="pl-1">{highlight}</li>
                     ))}
                   </ul>
                 </div>

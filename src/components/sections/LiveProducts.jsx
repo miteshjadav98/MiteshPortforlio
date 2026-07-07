@@ -18,13 +18,13 @@ export function LiveProducts() {
           <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[100px] pointer-events-none" />
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 relative z-10">
-            <div className="p-10 md:p-14 flex flex-col justify-center">
+            <div className="p-6 sm:p-10 md:p-14 flex flex-col justify-center">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-sm font-medium w-fit mb-6">
                 <Bot size={16} />
                 <span>Live Product Showcase</span>
               </div>
-              
-              <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
+
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
                 Enterprise PDF Chatbot
               </h3>
               
@@ -41,7 +41,7 @@ export function LiveProducts() {
               </div>
             </div>
             
-            <div className="relative bg-[#111] p-8 lg:p-10 border-t lg:border-t-0 lg:border-l border-white/5 flex items-center justify-center min-h-[300px]">
+            <div className="relative bg-[#111] p-5 sm:p-8 lg:p-10 border-t lg:border-t-0 lg:border-l border-white/5 flex items-center justify-center min-h-[300px]">
               {/* Abstract Representation of the product */}
               <div className="w-full max-w-sm rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-black">
                 <div className="h-8 bg-[#1a1a1a] border-b border-white/10 flex items-center px-4 gap-2">
@@ -92,13 +92,13 @@ export function LiveProducts() {
           <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[100px] pointer-events-none" />
           
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 relative z-10">
-            <div className="p-10 md:p-14 flex flex-col justify-center lg:order-2">
+            <div className="p-6 sm:p-10 md:p-14 flex flex-col justify-center lg:order-2">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-sm font-medium w-fit mb-6">
                 <Store size={16} />
                 <span>Live Product Showcase</span>
               </div>
-              
-              <h3 className="text-3xl md:text-4xl font-bold text-white mb-4">
+
+              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
                 AI KhataBook
               </h3>
               
@@ -121,7 +121,7 @@ export function LiveProducts() {
               </div>
             </div>
             
-            <div className="relative bg-[#111] p-8 lg:p-10 border-t lg:border-t-0 lg:border-r border-white/5 flex items-center justify-center min-h-[300px] lg:order-1">
+            <div className="relative bg-[#111] p-5 sm:p-8 lg:p-10 border-t lg:border-t-0 lg:border-r border-white/5 flex items-center justify-center min-h-[300px] lg:order-1">
               {/* AI Voice Chat Mockup */}
               <div className="w-full max-w-sm rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-[#0a0a0a]">
                 <div className="h-8 bg-[#1a1a1a] border-b border-white/10 flex items-center px-4 gap-2">

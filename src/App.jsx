@@ -10,7 +10,7 @@ import { Contact } from './components/sections/Contact';
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#050505] text-white selection:bg-blue-500/30">
+    <div className="relative z-10 min-h-screen text-white selection:bg-blue-500/30">
       <Navbar />
       <main>
         <Hero />

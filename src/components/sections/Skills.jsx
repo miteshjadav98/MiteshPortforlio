@@ -15,7 +15,7 @@ export function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="glass p-8 rounded-2xl relative overflow-hidden group"
+              className="glass p-6 sm:p-8 rounded-2xl relative overflow-hidden group hover:border-white/20 transition-colors"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-blue-500/5 rounded-full blur-2xl group-hover:bg-blue-500/10 transition-colors" />
               

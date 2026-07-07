@@ -35,6 +35,14 @@ export const PROJECTS = [
   },
   {
     id: 3,
+    title: "SuperBot – Plug-and-Play AI Agent Platform",
+    description: "A multi-agent AI platform with one branded chat UI and a 'Super Bot' LLM router that auto-routes each message to the right agent. Ships specialized agents (Personal Chef, Email Agent with human-in-the-loop approval, Wedding Planner, PDF RAG Chatbot, Movie Recommender) on a plug-and-play registry — adding an agent is one file plus three one-line registrations. Backed by LangGraph, FastAPI, MongoDB Atlas Vector Search, and per-user JWT auth.",
+    tech: ["LangGraph", "FastAPI", "Next.js", "MongoDB Atlas", "MCP", "RAG", "JWT Auth"],
+    demoUrl: "https://aibot.miteklabs.tech",
+    githubUrl: "https://github.com/miteshjadav98/SuperAIBot"
+  },
+  {
+    id: 4,
     title: "E-Commerce Application",
     description: "A microservices-based platform (4+ services) streamlining user management, product catalogs, and payments. Features RazorPay, OAuth 2.0, Elasticsearch, Redis caching, and a Kafka event-driven notification service.",
     tech: ["Java", "Spring Boot", "Microservices", "MySQL", "Kafka", "Elasticsearch", "Redis"],
@@ -81,7 +89,7 @@ export const EXPERIENCE = [
       "Collaborated with Product Owners to boost customer satisfaction by 30–40% through Live Chat and AI Chatbot solutions.",
       "Contributed to NestJS (Node.js + TypeScript) application architecture, optimizing code modules and aligning with enterprise standards.",
       "Integrated Azure Cosmos DB for chat session and transcript storage, and Redis for request queuing and caching, improving system responsiveness and reducing latency.",
-      "Enhanced bot intelligence and user experience by integrating LUIS, QnA Maker, and Nexthink for proactive issue detection and self-healing for 50K+ users.",
+      "Enhanced bot intelligence and user experience by integrating LUIS, QnA Maker, and Nexthink for proactive issue detection and self-healing for 90K+ users.",
       "Delivered seamless Genesys Live Chat integration, enabling agents to manage multiple concurrent conversations and reducing average resolution time by 70%.",
       "Developed APIs to track key performance indicators (KPIs), leveraging data analytics to provide actionable business insights.",
       "Streamlined IT service operations by integrating ServiceNow and BMC Remedy, ensuring adherence to ITIL best practices.",
@@ -115,13 +123,30 @@ export const ACHIEVEMENTS = [
     title: "TCS On the Spot/Team Award",
     description: "Recognized for outstanding contributions and exceptional performance",
     achievement: "Multiple Awards",
-    year: "2022, 2024, 2025"
+    year: "2022, 2023, 2024, 2025"
   },
   {
     id: 3,
     title: "AWS Certified Cloud Practitioner",
     description: "Industry-recognized cloud certification",
-    achievement: "AWS Certification",
-    year: "Certified"
+    achievement: "View Certificate",
+    year: "Certified",
+    url: "https://www.credly.com/badges/0a545562-7e19-4107-80f0-a096ab183819"
+  },
+  {
+    id: 4,
+    title: "LangGraph Essentials – LangChain Academy",
+    description: "Completed the LangGraph Essentials course & certification for building stateful, multi-agent LLM applications.",
+    achievement: "View Certificate",
+    year: "Certified",
+    url: "https://academy.langchain.com/certificates/wz17pdi6ag"
+  },
+  {
+    id: 5,
+    title: "LangChain Essentials – LangChain Academy",
+    description: "Completed the LangChain course & certification for building LLM-powered applications with chains, tools, and agents.",
+    achievement: "View Certificate",
+    year: "Certified",
+    url: "https://academy.langchain.com/certificates/uvsbprvnoz"
   }
 ];
