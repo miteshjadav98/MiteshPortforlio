@@ -19,14 +19,6 @@ export const PERSONAL_INFO = {
 export const PROJECTS = [
   {
     id: 1,
-    title: "PDF Chatbot",
-    description: "An intelligent platform enabling users to converse with PDF documents using RAG, LLMs, and vector search.",
-    tech: ["FastAPI", "RAG", "Ollama API", "React"],
-    demoUrl: "https://chatbot.miteklabs.tech",
-    githubUrl: "https://github.com/miteshjadav98/PDFChatbot"
-  },
-  {
-    id: 2,
     title: "AI KhataBook – CRM with Voice AI",
     description: "A next-generation CRM ecosystem for shopkeepers featuring a multilingual AI Voice Assistant. Shopkeepers can manage ledgers, inventory, and customers through a modern UI, or simply speak to an AI Copilot in Hindi, Gujarati, or English to query their shop data conversationally using LangGraph and Sarvam AI.",
     tech: ["Next.js", "NestJS", "FastAPI", "LangGraph", "Ollama", "Sarvam AI", "PostgreSQL", "Prisma", "PM2"],
@@ -34,7 +26,7 @@ export const PROJECTS = [
     githubUrl: "https://github.com/miteshjadav98/AIKhataBookAssistant"
   },
   {
-    id: 3,
+    id: 2,
     title: "SuperBot – Plug-and-Play AI Agent Platform",
     description: "A multi-agent AI platform with one branded chat UI and a 'Super Bot' LLM router that auto-routes each message to the right agent. Ships specialized agents (Personal Chef, Email Agent with human-in-the-loop approval, Wedding Planner, PDF RAG Chatbot, Movie Recommender) on a plug-and-play registry — adding an agent is one file plus three one-line registrations. Backed by LangGraph, FastAPI, MongoDB Atlas Vector Search, and per-user JWT auth.",
     tech: ["LangGraph", "FastAPI", "Next.js", "MongoDB Atlas", "MCP", "RAG", "JWT Auth"],
@@ -42,7 +34,7 @@ export const PROJECTS = [
     githubUrl: "https://github.com/miteshjadav98/SuperAIBot"
   },
   {
-    id: 4,
+    id: 3,
     title: "E-Commerce Application",
     description: "A microservices-based platform (4+ services) streamlining user management, product catalogs, and payments. Features RazorPay, OAuth 2.0, Elasticsearch, Redis caching, and a Kafka event-driven notification service.",
     tech: ["Java", "Spring Boot", "Microservices", "MySQL", "Kafka", "Elasticsearch", "Redis"],

@@ -29,11 +29,11 @@ export function LiveProducts() {
               </h3>
               
               <p className="text-gray-400 text-lg mb-8">
-                A highly scalable RAG-based conversational AI platform. Upload your documents and get intelligent, context-aware answers instantly powered by FastAPI and Ollama.
+                A scalable RAG chatbot, now an agent inside the SuperBot platform. Attach your PDFs in chat and get intelligent, context-aware answers — grounded via MongoDB Atlas Vector Search with per-user document isolation.
               </p>
-              
+
               <div className="flex flex-col sm:flex-row gap-4 mt-auto">
-                <a href="http://chatbot.miteklabs.tech" target="_blank" rel="noreferrer">
+                <a href="https://aibot.miteklabs.tech/?assistantId=pdf_chatbot" target="_blank" rel="noreferrer">
                   <Button variant="gradient" className="gap-2 w-full sm:w-auto">
                     Try it now <ExternalLink size={18} />
                   </Button>
