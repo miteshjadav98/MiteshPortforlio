@@ -1,71 +1,108 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Section } from '../layout/Section';
 import { PERSONAL_INFO } from '../../data/constants';
-import { Mail, ExternalLink } from 'lucide-react';
+import { Mail, Check, Copy, ExternalLink } from 'lucide-react';
 import { Github, Linkedin } from '../ui/Icons';
 
 export function Contact() {
-  const contactLinks = [
-    {
-      name: 'Email',
-      value: PERSONAL_INFO.email,
-      href: `mailto:${PERSONAL_INFO.email}`,
-      icon: Mail,
-      color: 'text-rose-400'
-    },
-    {
-      name: 'LinkedIn',
-      value: 'Connect with me',
-      href: PERSONAL_INFO.social.linkedin,
-      icon: Linkedin,
-      color: 'text-blue-500'
-    },
-    {
-      name: 'GitHub',
-      value: 'View my repositories',
-      href: PERSONAL_INFO.social.github,
-      icon: Github,
-      color: 'text-gray-300'
-    },
-    {
-      name: 'LeetCode',
-      value: 'See my coding stats',
-      href: PERSONAL_INFO.social.leetcode,
-      icon: ExternalLink,
-      color: 'text-yellow-500'
+  const [copied, setCopied] = useState(false);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(PERSONAL_INFO.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      window.location.href = `mailto:${PERSONAL_INFO.email}`;
     }
+  };
+
+  const socials = [
+    { name: 'GitHub', href: PERSONAL_INFO.social.github, icon: Github },
+    { name: 'LinkedIn', href: PERSONAL_INFO.social.linkedin, icon: Linkedin },
+    { name: 'LeetCode', href: PERSONAL_INFO.social.leetcode, icon: ExternalLink },
   ];
 
   return (
-    <Section id="contact" title="Get in Touch" subtitle="Let's build something amazing together.">
-      <div className="max-w-3xl mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {contactLinks.map((link, index) => {
-            const Icon = link.icon;
+    <section id="contact" className="relative scroll-mt-24 py-24 md:py-36 overflow-hidden">
+      <div className="absolute inset-0 dot-grid pointer-events-none" />
+      <div className="container mx-auto max-w-4xl px-5 sm:px-6 md:px-10 relative z-10 text-center">
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="eyebrow justify-center flex items-center gap-3 mb-6"
+        >
+          <span className="h-px w-8 bg-teal-300/40" /> 05 — Contact <span className="h-px w-8 bg-teal-300/40" />
+        </motion.p>
+
+        <motion.h2
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+          className="text-balance font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6"
+        >
+          Have an AI product in mind?
+          <br />
+          <span className="text-gradient">Let's ship it together.</span>
+        </motion.h2>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
+          className="text-lg text-zinc-400 max-w-xl mx-auto mb-10"
+        >
+          Currently open to Senior AI / GenAI Engineer roles and ambitious agentic-AI projects. I usually reply within a day.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <a
+            href={`mailto:${PERSONAL_INFO.email}`}
+            className="inline-flex items-center gap-2.5 h-13 px-7 py-3.5 rounded-full bg-white text-black font-medium hover:bg-teal-200 transition-colors shadow-[0_0_40px_rgba(45,212,191,0.25)]"
+          >
+            <Mail size={18} /> {PERSONAL_INFO.email}
+          </a>
+          <button
+            onClick={copyEmail}
+            className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full glass text-zinc-300 hover:text-white hover:bg-white/10 transition-colors text-sm"
+          >
+            {copied ? <><Check size={16} className="text-emerald-400" /> Copied!</> : <><Copy size={16} /> Copy email</>}
+          </button>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.35 }}
+          className="flex items-center justify-center gap-3 mt-10"
+        >
+          {socials.map((s) => {
+            const Icon = s.icon;
             return (
-              <motion.a
-                key={link.name}
-                href={link.href}
+              <a
+                key={s.name}
+                href={s.href}
                 target="_blank"
                 rel="noreferrer"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="glass p-6 rounded-2xl flex items-center gap-4 hover:bg-white/5 transition-colors group"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-white/10 text-sm text-zinc-400 hover:text-white hover:border-white/25 transition-colors"
               >
-                <div className={`p-3 bg-[#111] rounded-xl border border-white/10 group-hover:scale-110 transition-transform ${link.color}`}>
-                  <Icon size={24} />
-                </div>
-                <div>
-                  <h4 className="text-white font-medium">{link.name}</h4>
-                  <span className="text-gray-400 text-sm">{link.value}</span>
-                </div>
-              </motion.a>
+                <Icon size={16} /> {s.name}
+              </a>
             );
           })}
-        </div>
+        </motion.div>
       </div>
-    </Section>
+    </section>
   );
 }

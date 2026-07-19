@@ -1,64 +1,60 @@
 import { motion } from 'framer-motion';
-import { Trophy, Award, Zap, GraduationCap, ExternalLink } from 'lucide-react';
+import { Trophy, Award, Zap, GraduationCap, ArrowUpRight } from 'lucide-react';
 import { Section } from '../layout/Section';
+import { SpotlightCard } from '../ui/SpotlightCard';
 import { ACHIEVEMENTS } from '../../data/constants';
 
-export function Achievements() {
-  const getIcon = (id) => {
-    switch (id) {
-      case 1:
-        return Trophy;
-      case 2:
-        return Award;
-      case 3:
-        return Zap;
-      case 4:
-      case 5:
-        return GraduationCap;
-      default:
-        return Trophy;
-    }
-  };
+const ICONS = { 1: Trophy, 2: Award, 3: Zap, 4: GraduationCap, 5: GraduationCap };
 
+export function Achievements() {
   return (
-    <Section id="achievements" title="Achievements & Certifications" subtitle="Recognition and milestones in my professional journey.">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <Section
+      id="achievements"
+      index="04"
+      eyebrow="Proof"
+      title="Certifications & recognition."
+    >
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {ACHIEVEMENTS.map((achievement, index) => {
-          const Icon = getIcon(achievement.id);
+          const Icon = ICONS[achievement.id] ?? Trophy;
           const isLink = Boolean(achievement.url);
-          const Wrapper = isLink ? motion.a : motion.div;
-          const linkProps = isLink
-            ? { href: achievement.url, target: '_blank', rel: 'noreferrer' }
-            : {};
+          const inner = (
+            <SpotlightCard className="h-full p-6 group">
+              <div className="flex items-start justify-between mb-4">
+                <div className="p-2.5 bg-white/[0.04] rounded-xl border border-white/10">
+                  <Icon className="text-amber-300" size={20} />
+                </div>
+                {isLink && (
+                  <ArrowUpRight size={18} className="text-zinc-600 group-hover:text-teal-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all" />
+                )}
+              </div>
+              <h3 className="font-display font-bold text-white mb-1.5">{achievement.title}</h3>
+              <p className="text-sm text-zinc-400 mb-4">{achievement.description}</p>
+              <div className="flex items-center justify-between mt-auto">
+                <span className="px-3 py-1 bg-amber-400/[0.08] border border-amber-300/20 rounded-full font-mono text-xs text-amber-200">
+                  {achievement.achievement}
+                </span>
+                <span className="font-mono text-xs text-zinc-600">{achievement.year}</span>
+              </div>
+            </SpotlightCard>
+          );
+
           return (
-            <Wrapper
+            <motion.div
               key={achievement.id}
-              {...linkProps}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className={`glass p-6 rounded-2xl relative overflow-hidden group ${isLink ? 'block hover:border-yellow-500/30 transition-colors' : ''}`}
+              viewport={{ once: true, margin: '-40px' }}
+              transition={{ duration: 0.5, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="absolute top-0 right-0 w-24 h-24 bg-yellow-500/5 rounded-full blur-2xl group-hover:bg-yellow-500/10 transition-colors" />
-
-              <div className="flex items-start gap-4 relative z-10">
-                <div className="p-3 bg-[#111] rounded-xl border border-yellow-500/20 group-hover:scale-110 transition-transform">
-                  <Icon className="text-yellow-400" size={24} />
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-lg font-bold text-white mb-1">{achievement.title}</h3>
-                  <p className="text-gray-400 text-sm mb-2">{achievement.description}</p>
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex items-center gap-1 px-3 py-1 bg-yellow-500/10 border border-yellow-500/30 rounded text-sm text-yellow-300 font-medium">
-                      {achievement.achievement}
-                      {isLink && <ExternalLink size={13} />}
-                    </span>
-                    <span className="text-xs text-gray-500">{achievement.year}</span>
-                  </div>
-                </div>
-              </div>
-            </Wrapper>
+              {isLink ? (
+                <a href={achievement.url} target="_blank" rel="noreferrer" className="block h-full">
+                  {inner}
+                </a>
+              ) : (
+                inner
+              )}
+            </motion.div>
           );
         })}
       </div>

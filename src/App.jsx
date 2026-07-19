@@ -10,15 +10,15 @@ import { Contact } from './components/sections/Contact';
 
 function App() {
   return (
-    <div className="relative z-10 min-h-screen text-white selection:bg-blue-500/30">
+    <div className="relative z-10 min-h-screen text-zinc-100 selection:bg-teal-400/30">
       <Navbar />
       <main>
         <Hero />
         <Projects />
-        <Skills />
-        <Experience />
-        <Achievements />
         <LiveProducts />
+        <Experience />
+        <Skills />
+        <Achievements />
         <Contact />
       </main>
       <Footer />

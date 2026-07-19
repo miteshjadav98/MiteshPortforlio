@@ -13,7 +13,7 @@ export const Card = forwardRef(({ className, children, ...props }, ref) => (
 Card.displayName = "Card";
 
 export const Badge = ({ children, className }) => (
-  <span className={cn("px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20", className)}>
+  <span className={cn("px-2.5 py-1 rounded-full font-mono text-[11px] bg-teal-400/[0.08] text-teal-200 border border-teal-300/20", className)}>
     {children}
   </span>
 );

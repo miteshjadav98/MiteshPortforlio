@@ -1,13 +1,13 @@
-import { Code2, Database, BrainCircuit, Cloud, Server, Terminal, Bot, Workflow, Layers } from 'lucide-react';
+import { Code2, Database, BrainCircuit, Cloud, Bot, ShieldCheck } from 'lucide-react';
 
 export const PERSONAL_INFO = {
   name: "Mitesh Jadav",
-  role: "AI Engineer & Backend Developer",
-  tagline: "Building AI-powered products & scalable backend systems",
-  description: "Specializing in Node.js, FastAPI, RAG, chatbots, Azure, Terraform, and CI/CD to create intelligent, scalable, and infrastructure-driven applications.",
+  role: "AI Engineer · Conversational AI · Agentic AI",
+  tagline: "I build agentic AI systems that ship to 90K+ enterprise users",
+  description: "GenAI / Agentic AI Engineer with 5 years of experience designing, building, and deploying LLM-powered conversational, RAG, and multi-agent systems for global enterprise clients — ExxonMobil, Shell, and Walgreens Boots Alliance.",
   email: "jadavmitesh.jd@gmail.com",
   phone: "+91-8156069327",
-  location: "Gandhinagar",
+  location: "Gandhinagar, India",
   social: {
     linkedin: "https://linkedin.com/in/miteshjadavd/",
     github: "https://github.com/miteshjadav98",
@@ -16,28 +16,52 @@ export const PERSONAL_INFO = {
   }
 };
 
+export const STATS = [
+  { value: 5, suffix: "+", label: "Years building AI systems" },
+  { value: 90, suffix: "K+", label: "Enterprise users served" },
+  { value: 70, suffix: "%", label: "Faster incident resolution" },
+  { value: 3, suffix: "", label: "Fortune-500 clients" },
+];
+
+export const MARQUEE_TECH = [
+  "LangGraph", "LangChain", "Azure OpenAI", "MCP", "RAG", "FAISS", "FastAPI",
+  "Python", "NestJS", "TypeScript", "Node.js", "Terraform", "Azure", "Redis",
+  "MongoDB Atlas", "PostgreSQL", "Docker", "GitHub Actions",
+];
+
 export const PROJECTS = [
   {
     id: 1,
-    title: "AI KhataBook – CRM with Voice AI",
-    description: "A next-generation CRM ecosystem for shopkeepers featuring a multilingual AI Voice Assistant. Shopkeepers can manage ledgers, inventory, and customers through a modern UI, or simply speak to an AI Copilot in Hindi, Gujarati, or English to query their shop data conversationally using LangGraph and Sarvam AI.",
-    tech: ["Next.js", "NestJS", "FastAPI", "LangGraph", "Ollama", "Sarvam AI", "PostgreSQL", "Prisma", "PM2"],
+    title: "SuperBot — Multi-Agent AI Platform",
+    description: "A plug-and-play multi-agent platform where an LLM-powered supervisor routes each message to the best of 6 specialized agents — RAG PDF chatbot, multi-tool Wedding Planner, human-in-the-loop Email Agent, and more.",
+    highlights: [
+      "Production-style RAG with hybrid ingestion: Azure Document Intelligence OCR + vision LLM for embedded diagrams, reranked over MongoDB Atlas Vector Search",
+      "Per-user document isolation with JWT-enforced retrieval — users can never access each other's data",
+      "MCP tool servers with config-driven loading; one LLM factory spanning Azure OpenAI, Anthropic, Gemini & Ollama",
+    ],
+    tech: ["LangGraph", "FastAPI", "Next.js", "MCP", "Azure OpenAI", "MongoDB Atlas", "LangSmith"],
+    demoUrl: "https://aibot.miteklabs.tech",
+    githubUrl: "https://github.com/miteshjadav98/SuperAIBot",
+    flagship: true
+  },
+  {
+    id: 2,
+    title: "AI KhataBook — CRM with Voice AI",
+    description: "A multi-tenant CRM SaaS for Indian shopkeepers — customers, suppliers, inventory, invoicing — paired with a multilingual AI Voice Copilot that answers business questions in Hindi, Gujarati, or English.",
+    highlights: [
+      "Conversational reporting layer with Python + LangChain over Azure OpenAI for invoice & transaction Q&A",
+      "JWT auth + Redis caching improving system response times by ~40%",
+    ],
+    tech: ["NestJS", "PostgreSQL", "LangChain", "Sarvam AI", "Next.js", "Redis", "JWT"],
     demoUrl: "https://app.miteklabs.tech",
     githubUrl: "https://github.com/miteshjadav98/AIKhataBookAssistant"
   },
   {
-    id: 2,
-    title: "SuperBot – Plug-and-Play AI Agent Platform",
-    description: "A multi-agent AI platform with one branded chat UI and a 'Super Bot' LLM router that auto-routes each message to the right agent. Ships specialized agents (Personal Chef, Email Agent with human-in-the-loop approval, Wedding Planner, PDF RAG Chatbot, Movie Recommender) on a plug-and-play registry — adding an agent is one file plus three one-line registrations. Backed by LangGraph, FastAPI, MongoDB Atlas Vector Search, and per-user JWT auth.",
-    tech: ["LangGraph", "FastAPI", "Next.js", "MongoDB Atlas", "MCP", "RAG", "JWT Auth"],
-    demoUrl: "https://aibot.miteklabs.tech",
-    githubUrl: "https://github.com/miteshjadav98/SuperAIBot"
-  },
-  {
     id: 3,
-    title: "E-Commerce Application",
-    description: "A microservices-based platform (4+ services) streamlining user management, product catalogs, and payments. Features RazorPay, OAuth 2.0, Elasticsearch, Redis caching, and a Kafka event-driven notification service.",
-    tech: ["Java", "Spring Boot", "Microservices", "MySQL", "Kafka", "Elasticsearch", "Redis"],
+    title: "E-Commerce Microservices",
+    description: "A microservices platform (4+ services) for user management, catalogs, and payments — RazorPay, OAuth 2.0, Elasticsearch search, Redis caching, and Kafka event-driven notifications.",
+    highlights: [],
+    tech: ["Java", "Spring Boot", "Kafka", "MySQL", "Elasticsearch", "Redis"],
     demoUrl: "#",
     githubUrl: "https://github.com/miteshjadav98/"
   }
@@ -45,78 +69,105 @@ export const PROJECTS = [
 
 export const SKILLS = [
   {
-    category: "Backend Development",
-    icon: Server,
-    items: ["Node.js", "NestJS", "Express.js", "FastAPI", "Spring Boot", "Java", "Python", "TypeScript"]
-  },
-  {
-    category: "AI & Machine Learning",
+    category: "Generative AI & Agentic Systems",
     icon: BrainCircuit,
-    items: ["RAG Pipelines", "LLMs (OpenAI, Ollama)", "LangChain", "LangGraph", "Prompt Engineering", "Sarvam AI (TTS/STT)", "Chatbots", "LUIS", "QnA Maker"]
+    featured: true,
+    items: ["Azure OpenAI (GPT-4.1, GPT-5.4)", "LangChain", "LangGraph", "MCP", "Multi-Agent Orchestration", "Prompt Engineering", "AI Evaluation", "AI Architecture Design"]
   },
   {
-    category: "Databases & Cloud",
+    category: "RAG & Retrieval",
     icon: Database,
-    items: ["MongoDB", "Azure Cosmos DB", "MySQL", "Redis", "Azure", "AWS", "Elasticsearch"]
+    items: ["RAG Architecture", "FAISS", "Azure Text Embeddings", "Sentence Transformers", "Semantic Search", "Vector DBs", "Chunking & Ingestion Pipelines"]
   },
   {
-    category: "Infrastructure & DevOps",
+    category: "Conversational AI",
+    icon: Bot,
+    items: ["MS Bot Framework", "LUIS", "QnA Maker", "Azure Cognitive Services", "Genesys", "Nexthink", "ServiceNow", "BMC Remedy", "ITIL/ITSM Automation"]
+  },
+  {
+    category: "Languages & Frameworks",
+    icon: Code2,
+    items: ["Python", "FastAPI", "TypeScript", "Node.js", "NestJS", "Express.js", "Java", "Spring Boot", "REST APIs", "Microservices"]
+  },
+  {
+    category: "Cloud, DevOps & Data",
     icon: Cloud,
-    items: ["Terraform", "Azure", "Infrastructure as Code", "GitHub Actions", "CI/CD", "Docker", "Git/GitHub"]
+    items: ["Azure (App Service, Cosmos DB, Functions)", "AWS", "Terraform", "Docker", "Azure DevOps", "GitHub Actions", "CI/CD", "Redis", "MongoDB", "PostgreSQL"]
   },
   {
-    category: "Architecture & Integration",
-    icon: Workflow,
-    items: ["Microservices", "REST API", "Event-Driven Architecture", "Kafka", "ServiceNow", "BMC Remedy", "Genesys Live Chat", "Nexthink"]
+    category: "Security & Integrations",
+    icon: ShieldCheck,
+    items: ["JWT", "OAuth 2.0", "Azure AD SSO", "WebSockets", "Smart Card API", "MS Teams Channel"]
   }
 ];
 
-export const EXPERIENCE = [
-  {
-    id: 1,
-    company: "Tata Consultancy Services",
-    role: "Backend Engineer",
-    duration: "Jun 2021 - Present",
-    highlights: [
-      "Collaborated with Product Owners to boost customer satisfaction by 30–40% through Live Chat and AI Chatbot solutions.",
-      "Contributed to NestJS (Node.js + TypeScript) application architecture, optimizing code modules and aligning with enterprise standards.",
-      "Integrated Azure Cosmos DB for chat session and transcript storage, and Redis for request queuing and caching, improving system responsiveness and reducing latency.",
-      "Enhanced bot intelligence and user experience by integrating LUIS, QnA Maker, and Nexthink for proactive issue detection and self-healing for 90K+ users.",
-      "Delivered seamless Genesys Live Chat integration, enabling agents to manage multiple concurrent conversations and reducing average resolution time by 70%.",
-      "Developed APIs to track key performance indicators (KPIs), leveraging data analytics to provide actionable business insights.",
-      "Streamlined IT service operations by integrating ServiceNow and BMC Remedy, ensuring adherence to ITIL best practices.",
-      "Leading development of a Python-based Generative AI chatbot using FastAPI and LangChain tool agent framework for enterprise systems.",
-      "Built infrastructure as code using Terraform in Azure to provision and manage cloud resources reliably and consistently.",
-      "Set up CI/CD pipelines using GitHub Actions for continuous integration and deployment, automating testing and release workflows."
-    ]
-  }
-];
+export const EXPERIENCE = {
+  company: "Tata Consultancy Services",
+  role: "Senior Backend & AI Engineer",
+  duration: "Jul 2021 – Present",
+  summary: "Delivered AI / GenAI chatbot solutions across three Fortune-500 client engagements — leading architecture, development, and production deployment on Azure.",
+  engagements: [
+    {
+      id: 1,
+      name: "ITChat",
+      client: "ExxonMobil",
+      region: "USA",
+      period: "2025 – Present",
+      accent: "teal",
+      tags: ["LangGraph", "Azure OpenAI", "FAISS", "NestJS", "FastAPI"],
+      highlights: [
+        "Leading an Agentic AI chatbot serving 90K+ enterprise users for ITSM on ServiceNow — NestJS core with Python/FastAPI microservices for the agentic layer.",
+        "Architected a LangGraph multi-agent tool flow: KB search, ticket create/check, and remote remediation from one conversational interface.",
+        "RAG over ServiceNow KB with Azure OpenAI embeddings + FAISS, cutting manual KB lookups by ~60%.",
+        "Built a self-improving Learning Dashboard that turns resolved incidents into LLM-generated KB articles via human-in-the-loop review.",
+        "Nexthink remote actions enable self-healing for common L1 incidents directly from chat.",
+      ]
+    },
+    {
+      id: 2,
+      name: "Sam Chatbot",
+      client: "Royal Dutch Shell",
+      region: "London, Europe",
+      period: "2023 – 2025",
+      accent: "indigo",
+      tags: ["Node.js", "LUIS", "Genesys", "Terraform", "Cosmos DB"],
+      highlights: [
+        "Built and scaled an ITSM virtual assistant for Shell employees — tickets, status tracking, KB lookup, and password reset via ServiceNow.",
+        "LUIS + Azure Cognitive Services intent classification contributed to a 30–40% rise in CSAT.",
+        "Genesys Live Chat integration with ServiceNow + BMC Remedy automation cut average resolution time by 70%.",
+        "Smart Card API self-service password reset eliminated a high-volume L1 ticket category.",
+        "Azure OpenAI + Agentic AI POC became the blueprint for the next-gen agentic bot rollout.",
+      ]
+    },
+    {
+      id: 3,
+      name: "ITSM Chatbot",
+      client: "Walgreens Boots Alliance",
+      region: "USA",
+      period: "2021 – 2023",
+      accent: "sky",
+      tags: ["Bot Framework", "MS Teams", "BMC Remedy", "Spring Security"],
+      highlights: [
+        "Delivered a Microsoft Bot Framework ITSM chatbot on MS Teams and an Angular web interface for global users.",
+        "VIP / normal-user routing queues ensured priority handling for executives with balanced general load.",
+        "BMC Remedy KB search + ticketing automation reduced manual agent effort by ~35%.",
+        "Secured bot APIs with Java + Spring Security and Azure AD OAuth SSO.",
+      ]
+    }
+  ]
+};
 
 export const EDUCATION = [
   {
     id: 1,
-    institution: "Adani Institute of Infrastructure Engineering",
-    degree: "BE/B.Tech in Information and Communication Technology",
-    year: "2021",
-    score: "9.45 CGPA"
+    institution: "Adani University",
+    degree: "B.E. — Information & Communication Technology",
+    year: "2017 – 2021",
+    score: "9.45 / 10 CGPA"
   }
 ];
 
 export const ACHIEVEMENTS = [
-  {
-    id: 1,
-    title: "Academic Excellence",
-    description: "BE/B.Tech in Information and Communication Technology",
-    achievement: "9.45 CGPA",
-    year: "2021"
-  },
-  {
-    id: 2,
-    title: "TCS On the Spot/Team Award",
-    description: "Recognized for outstanding contributions and exceptional performance",
-    achievement: "Multiple Awards",
-    year: "2022, 2023, 2024, 2025"
-  },
   {
     id: 3,
     title: "AWS Certified Cloud Practitioner",
@@ -127,18 +178,32 @@ export const ACHIEVEMENTS = [
   },
   {
     id: 4,
-    title: "LangGraph Essentials – LangChain Academy",
-    description: "Completed the LangGraph Essentials course & certification for building stateful, multi-agent LLM applications.",
+    title: "LangGraph Essentials — LangChain Academy",
+    description: "Building stateful, multi-agent LLM applications",
     achievement: "View Certificate",
-    year: "Certified",
+    year: "2026",
     url: "https://academy.langchain.com/certificates/wz17pdi6ag"
   },
   {
     id: 5,
-    title: "LangChain Essentials – LangChain Academy",
-    description: "Completed the LangChain course & certification for building LLM-powered applications with chains, tools, and agents.",
+    title: "Introduction to LangChain (Python)",
+    description: "LLM apps with chains, tools, and agents",
     achievement: "View Certificate",
-    year: "Certified",
+    year: "2026",
     url: "https://academy.langchain.com/certificates/uvsbprvnoz"
+  },
+  {
+    id: 2,
+    title: "TCS On-the-Spot / Team Awards",
+    description: "Chatbot migration, Real-Time Translation rollout & Sam Chatbot delivery",
+    achievement: "2022 · 2024 · 2025",
+    year: "TCS"
+  },
+  {
+    id: 1,
+    title: "Academic Excellence",
+    description: "B.E. in ICT, Adani University",
+    achievement: "9.45 CGPA",
+    year: "2021"
   }
 ];

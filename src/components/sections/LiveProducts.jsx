@@ -5,7 +5,13 @@ import { Bot, ExternalLink, ArrowRight, Store, IndianRupee, Users, Book } from '
 
 export function LiveProducts() {
   return (
-    <Section id="products" className="bg-[#0a0a0a] border-y border-white/5">
+    <Section
+      id="products"
+      eyebrow="Live Demos"
+      title="Don't take my word for it — try them."
+      subtitle="Both products are deployed and running in production. Click in and talk to them."
+      className="bg-[#08080d] border-y border-white/5"
+    >
       <div className="max-w-5xl mx-auto space-y-12">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
