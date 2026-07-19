@@ -10,9 +10,9 @@ export const Button = forwardRef(({ className, variant = 'primary', size = 'defa
   const baseStyles = "inline-flex items-center justify-center rounded-full font-medium transition-all focus:outline-none disabled:opacity-50 disabled:pointer-events-none";
   
   const variants = {
-    primary: "bg-white text-black hover:bg-gray-200 shadow-[0_0_20px_rgba(255,255,255,0.3)]",
+    primary: "bg-white text-black hover:bg-teal-200 shadow-[0_0_28px_rgba(45,212,191,0.22)]",
     secondary: "glass text-white hover:bg-white/10",
-    gradient: "bg-gradient-to-r from-blue-600 to-purple-600 text-white hover:opacity-90 shadow-[0_0_20px_rgba(59,130,246,0.4)]"
+    gradient: "bg-gradient-to-r from-indigo-500 via-sky-500 to-teal-400 text-white hover:opacity-90 shadow-[0_0_24px_rgba(45,212,191,0.3)]"
   };
 
   const sizes = {
