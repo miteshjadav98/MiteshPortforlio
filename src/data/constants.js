@@ -4,7 +4,7 @@ export const PERSONAL_INFO = {
   name: "Mitesh Jadav",
   role: "AI Engineer · Conversational AI · Agentic AI",
   tagline: "I build agentic AI systems that ship to 90K+ enterprise users",
-  description: "GenAI / Agentic AI Engineer with 5 years of experience designing, building, and deploying LLM-powered conversational, RAG, and multi-agent systems for global enterprise clients — ExxonMobil, Shell, and Walgreens Boots Alliance.",
+  description: "GenAI / Agentic AI Engineer with 5 years of experience designing, building, and deploying LLM-powered conversational, RAG, and multi-agent systems for global enterprise clients across the Energy, Healthcare, and Retail sectors.",
   email: "jadavmitesh.jd@gmail.com",
   phone: "+91-8156069327",
   location: "Gandhinagar, India",
@@ -20,7 +20,7 @@ export const STATS = [
   { value: 5, suffix: "+", label: "Years building AI systems" },
   { value: 90, suffix: "K+", label: "Enterprise users served" },
   { value: 70, suffix: "%", label: "Faster incident resolution" },
-  { value: 3, suffix: "", label: "Fortune-500 clients" },
+  { value: 4, suffix: "", label: "Fortune-500 clients" },
 ];
 
 export const MARQUEE_TECH = [
@@ -105,13 +105,13 @@ export const EXPERIENCE = {
   company: "Tata Consultancy Services",
   role: "Senior Backend & AI Engineer",
   duration: "Jul 2021 – Present",
-  summary: "Delivered AI / GenAI chatbot solutions across three Fortune-500 client engagements — leading architecture, development, and production deployment on Azure.",
+  summary: "Delivered AI / GenAI chatbot solutions across four Fortune-500 client engagements — leading architecture, development, and production deployment on Azure.",
   engagements: [
     {
       id: 1,
       name: "ITChat",
-      client: "ExxonMobil",
-      region: "USA",
+      client: "Global Energy Enterprise",
+      region: "Fortune 100 · USA",
       period: "2025 – Present",
       accent: "teal",
       tags: ["LangGraph", "Azure OpenAI", "FAISS", "NestJS", "FastAPI"],
@@ -126,13 +126,13 @@ export const EXPERIENCE = {
     {
       id: 2,
       name: "Sam Chatbot",
-      client: "Royal Dutch Shell",
-      region: "London, Europe",
+      client: "Multinational Energy Corporation",
+      region: "Fortune 100 · Europe",
       period: "2023 – 2025",
       accent: "indigo",
       tags: ["Node.js", "LUIS", "Genesys", "Terraform", "Cosmos DB"],
       highlights: [
-        "Built and scaled an ITSM virtual assistant for Shell employees — tickets, status tracking, KB lookup, and password reset via ServiceNow.",
+        "Built and scaled an ITSM virtual assistant for enterprise employees — tickets, status tracking, KB lookup, and password reset via ServiceNow.",
         "LUIS + Azure Cognitive Services intent classification contributed to a 30–40% rise in CSAT.",
         "Genesys Live Chat integration with ServiceNow + BMC Remedy automation cut average resolution time by 70%.",
         "Smart Card API self-service password reset eliminated a high-volume L1 ticket category.",
@@ -141,9 +141,22 @@ export const EXPERIENCE = {
     },
     {
       id: 3,
+      name: "Voice Bot & ITSM Chatbot",
+      client: "Insurance & Consumer Goods",
+      region: "Fortune 500",
+      period: "2022 – 2023",
+      accent: "amber",
+      tags: ["Azure Cognitive Services", "Speech-to-Text", "IVR", "ServiceNow"],
+      highlights: [
+        "Built a voice bot for a multinational insurance & financial-services provider — policy and ITSM queries via speech-to-text / text-to-speech pipelines over Azure Cognitive Services and telephony / IVR.",
+        "Delivered an ITSM chatbot for a global consumer-goods manufacturer, automating ticket creation and KB lookups over ServiceNow and reducing L1 support load.",
+      ]
+    },
+    {
+      id: 4,
       name: "ITSM Chatbot",
-      client: "Walgreens Boots Alliance",
-      region: "USA",
+      client: "Global Healthcare & Pharmacy Retailer",
+      region: "Fortune 100 · USA",
       period: "2021 – 2023",
       accent: "sky",
       tags: ["Bot Framework", "MS Teams", "BMC Remedy", "Spring Security"],

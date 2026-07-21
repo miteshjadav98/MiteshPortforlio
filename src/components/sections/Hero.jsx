@@ -35,7 +35,7 @@ function CountUp({ value, suffix }) {
 
 const SCRIPT = [
   { cmd: 'whoami', out: ['mitesh — senior backend & ai engineer @ TCS'] },
-  { cmd: 'clients --fortune500', out: ['ExxonMobil · Shell · Walgreens Boots Alliance'] },
+  { cmd: 'clients --fortune500', out: ['Global Energy · Multinational Energy · Healthcare & Pharmacy Retailer'] },
   { cmd: 'stack --ai', out: ['LangGraph · RAG · Azure OpenAI · MCP · FAISS'] },
   { cmd: 'status', out: ['● shipping agentic AI to 90K+ users'] },
 ];
