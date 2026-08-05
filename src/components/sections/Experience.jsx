@@ -37,9 +37,9 @@ export function Experience() {
               <p className="text-sm text-zinc-400 mb-4">{EXPERIENCE.role}</p>
               <div className="space-y-2 font-mono text-xs text-zinc-500">
                 <p><span className="text-teal-300">▸</span> Global Energy Enterprise — Agentic ITSM AI</p>
-                <p><span className="text-indigo-300">▸</span> Multinational Energy Corp — Sam Chatbot</p>
+                <p><span className="text-indigo-300">▸</span> Shell — Sam Chatbot</p>
                 <p><span className="text-amber-300">▸</span> Insurance & Consumer Goods — Voice Bot</p>
-                <p><span className="text-sky-300">▸</span> Healthcare & Pharmacy Retailer — ITSM Bot</p>
+                <p><span className="text-sky-300">▸</span> Walgreens — ITSM Bot</p>
               </div>
             </SpotlightCard>
 

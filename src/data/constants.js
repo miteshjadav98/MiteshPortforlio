@@ -33,11 +33,12 @@ export const PROJECTS = [
   {
     id: 1,
     title: "SuperBot — Multi-Agent AI Platform",
-    description: "A plug-and-play multi-agent platform where an LLM-powered supervisor routes each message to the best of 6 specialized agents — RAG PDF chatbot, multi-tool Wedding Planner, human-in-the-loop Email Agent, and more.",
+    description: "A multi-agent AI platform where a planner decomposes each request into a task DAG, runs independent agents in parallel, and merges the results into one answer. Six specialized agents — RAG PDF Chatbot, Wedding Planner, human-in-the-loop Email Agent, Personal Assistant, Personal Chef, Movie Recommender — share one cross-agent memory, scoped per user.",
     highlights: [
-      "Production-style RAG with hybrid ingestion: Azure Document Intelligence OCR + vision LLM for embedded diagrams, reranked over MongoDB Atlas Vector Search",
-      "Per-user document isolation with JWT-enforced retrieval — users can never access each other's data",
-      "MCP tool servers with config-driven loading; one LLM factory spanning Azure OpenAI, Anthropic, Gemini & Ollama",
+      "Planner–executor orchestration: a single LLM call emits a bounded, inspectable task DAG; independent agents fan out in parallel via LangGraph and get merged into one reply",
+      "Cross-agent long-term memory (Mongo-backed) shared by all 6 agents, scoped per authenticated user — tell one agent something, another recalls it",
+      "Human-in-the-loop approval gates any destructive tool call (e.g. sending an email) by design — declarative, not an afterthought",
+      "RAG PDF chatbot with per-user document isolation over MongoDB Atlas Vector Search; MCP tool servers and a 5-provider LLM factory, both config-driven with no code changes",
     ],
     tech: ["LangGraph", "FastAPI", "Next.js", "MCP", "Azure OpenAI", "MongoDB Atlas", "LangSmith"],
     demoUrl: "https://aibot.miteklabs.tech",
@@ -126,7 +127,7 @@ export const EXPERIENCE = {
     {
       id: 2,
       name: "Sam Chatbot",
-      client: "Multinational Energy Corporation",
+      client: "Royal Dutch Shell",
       region: "Fortune 100 · Europe",
       period: "2023 – 2025",
       accent: "indigo",
@@ -155,7 +156,7 @@ export const EXPERIENCE = {
     {
       id: 4,
       name: "ITSM Chatbot",
-      client: "Global Healthcare & Pharmacy Retailer",
+      client: "Walgreens Boots Alliance",
       region: "Fortune 100 · USA",
       period: "2021 – 2023",
       accent: "sky",
@@ -190,12 +191,28 @@ export const ACHIEVEMENTS = [
     url: "https://www.credly.com/badges/0a545562-7e19-4107-80f0-a096ab183819"
   },
   {
+    id: 6,
+    title: "Microsoft Certified: Azure Fundamentals",
+    description: "Core Azure cloud services, security, and pricing",
+    achievement: "View Certificate",
+    year: "Certified",
+    url: "https://learn.microsoft.com/api/credentials/share/en-us/Miteshjadav-6698/B1EF8313101AE597?sharingId=47FAEDDA843C36A9"
+  },
+  {
     id: 4,
     title: "LangGraph Essentials — LangChain Academy",
     description: "Building stateful, multi-agent LLM applications",
     achievement: "View Certificate",
     year: "2026",
     url: "https://academy.langchain.com/certificates/wz17pdi6ag"
+  },
+  {
+    id: 7,
+    title: "Foundation: Introduction to LangGraph (Python)",
+    description: "In-depth foundations course on building production LangGraph agents",
+    achievement: "View Certificate",
+    year: "2026",
+    url: "https://academy.langchain.com/certificates/1tocpedmqc"
   },
   {
     id: 5,

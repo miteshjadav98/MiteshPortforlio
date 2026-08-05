@@ -4,7 +4,7 @@ import { Section } from '../layout/Section';
 import { SpotlightCard } from '../ui/SpotlightCard';
 import { ACHIEVEMENTS } from '../../data/constants';
 
-const ICONS = { 1: Trophy, 2: Award, 3: Zap, 4: GraduationCap, 5: GraduationCap };
+const ICONS = { 1: Trophy, 2: Award, 3: Zap, 4: GraduationCap, 5: GraduationCap, 6: Zap, 7: GraduationCap };
 
 export function Achievements() {
   return (
