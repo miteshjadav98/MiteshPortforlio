@@ -31,15 +31,21 @@ export function LiveProducts() {
               </div>
 
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
-                Enterprise PDF Chatbot
+                SuperBot — Multi-Agent AI Platform
               </h3>
-              
-              <p className="text-gray-400 text-lg mb-8">
-                A scalable RAG chatbot, now an agent inside the SuperBot platform. Attach your PDFs in chat and get intelligent, context-aware answers — grounded via MongoDB Atlas Vector Search with per-user document isolation.
+
+              <p className="text-gray-400 text-lg mb-6">
+                One chat UI, six specialized agents, and a planner that runs them in parallel when a request needs more than one — PDF RAG, a Wedding Planner, a human-in-the-loop Email Agent, and more, all sharing one cross-agent memory.
               </p>
 
+              <div className="flex flex-wrap gap-2 mb-8">
+                {["LangGraph", "FastAPI", "Next.js", "MCP", "MongoDB Atlas"].map(t => (
+                  <span key={t} className="px-2 py-1 rounded-full bg-white/5 border border-white/10 text-gray-400 text-xs font-medium">{t}</span>
+                ))}
+              </div>
+
               <div className="flex flex-col sm:flex-row gap-4 mt-auto">
-                <a href="https://aibot.miteklabs.tech/?assistantId=pdf_chatbot" target="_blank" rel="noreferrer">
+                <a href="https://aibot.miteklabs.tech" target="_blank" rel="noreferrer">
                   <Button variant="gradient" className="gap-2 w-full sm:w-auto">
                     Try it now <ExternalLink size={18} />
                   </Button>
@@ -61,13 +67,13 @@ export function LiveProducts() {
                       <Bot size={16} className="text-blue-400" />
                     </div>
                     <div className="bg-[#1a1a1a] p-3 rounded-lg rounded-tl-none border border-white/5 text-sm text-gray-300 w-[80%]">
-                      Hello! I'm ready to analyze your PDF documents. What would you like to know?
+                      Hi! I'm SuperBot. Ask me anything — I'll plan it out and bring in the right agents.
                     </div>
                   </div>
                   <div className="flex gap-3 flex-row-reverse">
                     <div className="w-8 h-8 rounded-full bg-purple-500/20 shrink-0" />
                     <div className="bg-blue-600/20 p-3 rounded-lg rounded-tr-none border border-blue-500/20 text-sm text-gray-300 w-[70%]">
-                      Can you summarize the architecture diagram on page 4?
+                      Summarize page 4 of this PDF, and suggest a movie for tonight.
                     </div>
                   </div>
                   <div className="flex gap-3">

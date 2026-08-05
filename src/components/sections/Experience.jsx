@@ -8,6 +8,7 @@ const ACCENTS = {
   teal: { text: 'text-teal-300', border: 'border-teal-300/25', bg: 'bg-teal-400/10' },
   indigo: { text: 'text-indigo-300', border: 'border-indigo-300/25', bg: 'bg-indigo-400/10' },
   sky: { text: 'text-sky-300', border: 'border-sky-300/25', bg: 'bg-sky-400/10' },
+  amber: { text: 'text-amber-300', border: 'border-amber-300/25', bg: 'bg-amber-400/10' },
 };
 
 export function Experience() {
@@ -16,7 +17,7 @@ export function Experience() {
       id="experience"
       index="02"
       eyebrow="Experience"
-      title="Five years. Three Fortune-500 AI rollouts."
+      title="Five years. Four Fortune-500 AI rollouts."
       subtitle={`${EXPERIENCE.role} at ${EXPERIENCE.company} — ${EXPERIENCE.summary}`}
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -35,8 +36,9 @@ export function Experience() {
               </div>
               <p className="text-sm text-zinc-400 mb-4">{EXPERIENCE.role}</p>
               <div className="space-y-2 font-mono text-xs text-zinc-500">
-                <p><span className="text-teal-300">▸</span> ExxonMobil — Agentic ITSM AI</p>
+                <p><span className="text-teal-300">▸</span> Global Energy Enterprise — Agentic ITSM AI</p>
                 <p><span className="text-indigo-300">▸</span> Shell — Sam Chatbot</p>
+                <p><span className="text-amber-300">▸</span> Insurance & Consumer Goods — Voice Bot</p>
                 <p><span className="text-sky-300">▸</span> Walgreens — ITSM Bot</p>
               </div>
             </SpotlightCard>
